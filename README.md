@@ -1,4 +1,4 @@
-# Sono+ remote settings 2
+# Sono+ remote settings
 
 Sono+ reads `settings.json` from https://paulboyce10.github.io/sonoplus-config/settings.json at launch, and when it comes back to the front (at most every 15 minutes). It keeps the last answer if the file can't be reached.
 
