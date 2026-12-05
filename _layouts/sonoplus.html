@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: "Sono+" }}</title>
+  <style>
+    :root { color-scheme: light dark; --accent: #F26B21; }
+    body { margin: 0; font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+           background: Canvas; color: CanvasText; }
+    main { max-width: 640px; margin: 0 auto; padding: 32px 20px 48px; }
+    header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; color: var(--accent); font-weight: 700; }
+    h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; }
+    .updated { color: GrayText; font-size: 14px; margin: 0 0 24px; }
+    h2 { font-size: 20px; margin: 28px 0 8px; }
+    a { color: var(--accent); }
+    img { max-width: 100%; border-radius: 12px; }
+    footer { margin-top: 40px; color: GrayText; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>Sono+</header>
+    <h1>{{ page.title }}</h1>
+    {% if page.updated %}<p class="updated">Updated {{ page.updated }}</p>{% endif %}
+    {{ content }}
+    <footer>Sono+ for Sonos</footer>
+  </main>
+</body>
+</html>

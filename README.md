@@ -12,3 +12,7 @@ Sono+ reads `settings.json` from https://paulboyce10.github.io/sonoplus-config/s
   - `minVersion`, `maxVersion`: only versions of Sono+ in this range, such as "2.4" or "2.4.1". Leave them empty for every version.
 
 To change it, edit `settings.json` on GitHub and commit. Pages publishes it within a minute or two.
+
+## The More Info page
+
+`info.md` is the page at https://paulboyce10.github.io/sonoplus-config/info, for a message's link button. Edit it on GitHub in Markdown (instructions are in a comment at the top of the file) and commit; it updates within a minute or two. Point a message at it by setting `"link": "https://paulboyce10.github.io/sonoplus-config/info"`.
