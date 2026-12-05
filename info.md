@@ -4,7 +4,7 @@ title: News from Sono+
 updated: 5 December 2026
 ---
 
-There's nothing new right now. When there is, it will be here.
+Your Music Services are now available in Sono+.
 
 <!--
 How to update this page
