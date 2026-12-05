@@ -1,3 +1,13 @@
 {
-  "sonosCloud": true
+  "sonosCloud": true,
+  "message": {
+    "show": true,
+    "id": "2026-12-05-test",
+    "title": "Test message",
+    "body": "This is a test of Sono+ messages from sonoplus-config.",
+    "link": "https://paulboyce10.github.io/sonoplus-config/",
+    "linkTitle": "",
+    "minVersion": "",
+    "maxVersion": ""
+  }
 }
