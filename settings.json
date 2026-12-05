@@ -1,7 +1,7 @@
 {
   "sonosCloud": true,
   "message": {
-    "show": true,
+    "show": false,
     "id": "2026-12-05-test",
     "title": "Test message",
     "body": "This is a test of Sono+ messages from sonoplus-config.",
