@@ -1,7 +1,7 @@
 {
   "sonosCloud": true,
   "message": {
-    "show": true,
+    "show": false,
     "id": "2026-12-05-test3",
     "title": "New Message",
     "body": "Important Message for Sono+ Users",
