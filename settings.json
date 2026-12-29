@@ -1,13 +1,13 @@
 {
   "sonosCloud": true,
   "message": {
-    "show": false,
-    "id": "2026-12-05-test3",
-    "title": "New Message",
-    "body": "Important Message for Sono+ Users",
-    "link": "https://paulboyce10.github.io/sonoplus-config/info",
-    "linkTitle": "Read More",
-    "minVersion": "",
-    "maxVersion": ""
-  }
+  "show": true,
+  "id": "2026-12-sono4-feedback",
+  "title": "Have you tried Sono+ 4?",
+  "body": "If you've subscribed or purchased, you can try the new design: go to Settings and turn on Sono+ 4 (Beta New Design). Then tap Send Feedback on the New Design to tell me what you think. I read every message.",
+  "link": "",
+  "linkTitle": "",
+  "minVersion": "3.5.1",
+  "maxVersion": ""
+}
 }
